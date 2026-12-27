@@ -4,7 +4,6 @@
  * Released under the GNU AGPL v3, as the original.
  *
  * Games: Gamba (1-100 roll with pity and jackpot), Rock-Paper-Scissors (1 copper per win), Deathroll (player vs Asmongold, 0 loses).
- * Design: claude/asmongold-npc.md in the Tofu Worldview project.
  */
 
 #include "Chat.h"
@@ -34,7 +33,7 @@
 
 namespace
 {
-    // npc_text IDs (registry: npc_text 900020 to 900029)
+    // npc_text IDs
     enum AsmonTexts : uint32
     {
         TEXT_MAIN             = 900020,
