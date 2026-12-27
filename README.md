@@ -11,6 +11,6 @@ Fork of [mod-npc-gambler](https://github.com/azerothcore/mod-npc-gambler) by the
 
 ## Install
 
-Clone into `modules/` of your AzerothCore source, re-run CMake, and rebuild. Copy `conf/npc_gambler.conf.dist` to `npc_gambler.conf`. Spawn the NPC with `.npc add 601020`.
+Clone into your AzerothCore source: `git clone https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-npc-gambler modules/mod-npc-gambler`, re-run CMake, and rebuild. Copy `conf/npc_gambler.conf.dist` to `npc_gambler.conf`. Spawn the NPC with `.npc add 601020`.
 
 License: AGPL-3.0. Maintained for [Tofu Worldview](https://github.com/Tofu-Worldview-AzerothCore).
